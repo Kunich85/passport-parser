@@ -1,0 +1,40 @@
+﻿# Персональные данные — НЕ загружать!
+visitors*.xlsx
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.heif
+*.pdf
+*.tiff
+*.tif
+*.bmp
+
+# Кэш OCR (содержит распознанные паспортные данные)
+passports/ocr_cache/
+*.qwen*.txt
+*.easy*.txt
+*.tess*.txt
+
+# База ГАР (большой файл)
+gar_index.db
+
+# Выходные данные
+output/
+review.txt
+
+# Системные файлы
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# Виртуальное окружение
+venv_pnt/
+venv/
+
+# Временные файлы
+_tmp_*
+*.tmp
