@@ -1,4 +1,4 @@
-"""
+﻿"""
 parser_passports.py — ПРОДАКШЕН-ВЕРСИЯ (финальная)
 """
 import os
@@ -1881,3 +1881,11 @@ def merge_records(all_data):
 
 if __name__ == "__main__":
     process_passports_folder()
+
+
+
+
+
+
+
+

@@ -1,4 +1,4 @@
-"""
+﻿"""
 config.py — Конфигурация системы парсинга паспортов
 """
 import os
@@ -94,3 +94,5 @@ VERIFIED_NAMES = {}
 NUMBER_FIX = {}
 
 REVIEW_WARN_THRESHOLD = 5
+
+
