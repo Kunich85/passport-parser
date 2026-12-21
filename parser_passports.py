@@ -572,7 +572,7 @@ def _parse_date_from_text(text):
 
 def _norm_reg_ocr(text):
     t = text.upper()
-    homoglyphs = str.maketrans('KTCMHXPABEOY', 'КТСМХРАВЕОУ')
+    homoglyphs = str.maketrans('KTCMHXPABEOY', 'КТСМНХРАВЕОУ')
     cyr = sum(1 for c in t if 'А' <= c <= 'Я')
     lat = sum(1 for c in t if 'A' <= c <= 'Z')
     if cyr > lat:
